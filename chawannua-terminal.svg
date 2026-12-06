@@ -165,7 +165,7 @@ text{font-family:'Fira Code','JetBrains Mono','SF Mono',Menlo,Consolas,'Liberati
 <text class="l12" x="28" y="358"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">gh stats --last-year</tspan></text>
 <rect class="c12" x="45.2" y="343" width="188.0" height="20" fill="#0d1117"/>
 <rect class="k12" x="45.2" y="345" width="8" height="16" fill="#c9d1d9"/>
-<text class="l13" x="28" y="382" xml:space="preserve"><tspan fill="#7d8590">stars </tspan><tspan fill="#ffbd2e">3</tspan><tspan fill="#7d8590">   commits </tspan><tspan fill="#39d353">857</tspan><tspan fill="#7d8590">   prs </tspan><tspan fill="#58a6ff">5</tspan><tspan fill="#7d8590">   issues </tspan><tspan fill="#58a6ff">2</tspan><tspan fill="#7d8590">   contributions </tspan><tspan fill="#39d353">879</tspan></text>
+<text class="l13" x="28" y="382" xml:space="preserve"><tspan fill="#7d8590">stars </tspan><tspan fill="#ffbd2e">3</tspan><tspan fill="#7d8590">   commits </tspan><tspan fill="#39d353">858</tspan><tspan fill="#7d8590">   prs </tspan><tspan fill="#58a6ff">4</tspan><tspan fill="#7d8590">   issues </tspan><tspan fill="#58a6ff">2</tspan><tspan fill="#7d8590">   contributions </tspan><tspan fill="#39d353">880</tspan></text>
 <text class="l14" x="28" y="406" xml:space="preserve"><tspan fill="#7d8590">streak </tspan><tspan fill="#f85149">1d</tspan><tspan fill="#7d8590"> current</tspan><tspan fill="#7d8590">   </tspan><tspan fill="#ffbd2e">6d</tspan><tspan fill="#7d8590"> longest</tspan></text>
 <text class="l15" x="28" y="430"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">gh langs --top 4</tspan></text>
 <rect class="c15" x="45.2" y="415" width="153.6" height="20" fill="#0d1117"/>
