@@ -30,112 +30,114 @@ text{font-family:'Fira Code','JetBrains Mono','SF Mono',Menlo,Consolas,'Liberati
 .l6{animation:l6 34.0s linear infinite}
 @keyframes l7{0%,9.35%{opacity:0}9.79%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l7{animation:l7 34.0s linear infinite}
-@keyframes l8{0%,9.71%{opacity:0}9.74%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l8{0%,9.71%{opacity:0}10.15%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l8{animation:l8 34.0s linear infinite}
-@keyframes c8{0%,9.71%{transform:translateX(0);animation-timing-function:steps(22)}11.97%,100%{transform:translateX(193.2px)}}
-.c8{animation:c8 34.0s infinite}
-@keyframes k8{0%,9.71%{opacity:0;transform:translateX(0);animation-timing-function:steps(22)}9.74%{opacity:1;transform:translateX(0);animation-timing-function:steps(22)}11.97%{opacity:1;transform:translateX(189.2px)}12.00%,100%{opacity:0;transform:translateX(189.2px)}}
-.k8{animation:k8 34.0s infinite}
-@keyframes l9{0%,13.00%{opacity:0}13.44%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l9{0%,10.06%{opacity:0}10.09%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l9{animation:l9 34.0s linear infinite}
+@keyframes c9{0%,10.06%{transform:translateX(0);animation-timing-function:steps(22)}12.32%,100%{transform:translateX(193.2px)}}
+.c9{animation:c9 34.0s infinite}
+@keyframes k9{0%,10.06%{opacity:0;transform:translateX(0);animation-timing-function:steps(22)}10.09%{opacity:1;transform:translateX(0);animation-timing-function:steps(22)}12.32%{opacity:1;transform:translateX(189.2px)}12.35%,100%{opacity:0;transform:translateX(189.2px)}}
+.k9{animation:k9 34.0s infinite}
 @keyframes l10{0%,13.35%{opacity:0}13.79%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l10{animation:l10 34.0s linear infinite}
 @keyframes l11{0%,13.71%{opacity:0}14.15%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l11{animation:l11 34.0s linear infinite}
-@keyframes l12{0%,14.06%{opacity:0}14.09%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l12{0%,14.06%{opacity:0}14.50%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l12{animation:l12 34.0s linear infinite}
-@keyframes c12{0%,14.06%{transform:translateX(0);animation-timing-function:steps(20)}16.12%,100%{transform:translateX(176.0px)}}
-.c12{animation:c12 34.0s infinite}
-@keyframes k12{0%,14.06%{opacity:0;transform:translateX(0);animation-timing-function:steps(20)}14.09%{opacity:1;transform:translateX(0);animation-timing-function:steps(20)}16.12%{opacity:1;transform:translateX(172.0px)}16.15%,100%{opacity:0;transform:translateX(172.0px)}}
-.k12{animation:k12 34.0s infinite}
-@keyframes l13{0%,17.15%{opacity:0}17.59%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l13{0%,14.41%{opacity:0}14.44%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l13{animation:l13 34.0s linear infinite}
+@keyframes c13{0%,14.41%{transform:translateX(0);animation-timing-function:steps(20)}16.47%,100%{transform:translateX(176.0px)}}
+.c13{animation:c13 34.0s infinite}
+@keyframes k13{0%,14.41%{opacity:0;transform:translateX(0);animation-timing-function:steps(20)}14.44%{opacity:1;transform:translateX(0);animation-timing-function:steps(20)}16.47%{opacity:1;transform:translateX(172.0px)}16.50%,100%{opacity:0;transform:translateX(172.0px)}}
+.k13{animation:k13 34.0s infinite}
 @keyframes l14{0%,17.50%{opacity:0}17.94%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l14{animation:l14 34.0s linear infinite}
-@keyframes l15{0%,17.85%{opacity:0}17.88%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l15{0%,17.85%{opacity:0}18.29%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l15{animation:l15 34.0s linear infinite}
-@keyframes c15{0%,17.85%{transform:translateX(0);animation-timing-function:steps(16)}19.50%,100%{transform:translateX(141.6px)}}
-.c15{animation:c15 34.0s infinite}
-@keyframes k15{0%,17.85%{opacity:0;transform:translateX(0);animation-timing-function:steps(16)}17.88%{opacity:1;transform:translateX(0);animation-timing-function:steps(16)}19.50%{opacity:1;transform:translateX(137.6px)}19.53%,100%{opacity:0;transform:translateX(137.6px)}}
-.k15{animation:k15 34.0s infinite}
-@keyframes l16{0%,20.53%{opacity:0}20.97%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l16{0%,18.21%{opacity:0}18.24%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l16{animation:l16 34.0s linear infinite}
+@keyframes c16{0%,18.21%{transform:translateX(0);animation-timing-function:steps(16)}19.85%,100%{transform:translateX(141.6px)}}
+.c16{animation:c16 34.0s infinite}
+@keyframes k16{0%,18.21%{opacity:0;transform:translateX(0);animation-timing-function:steps(16)}18.24%{opacity:1;transform:translateX(0);animation-timing-function:steps(16)}19.85%{opacity:1;transform:translateX(137.6px)}19.88%,100%{opacity:0;transform:translateX(137.6px)}}
+.k16{animation:k16 34.0s infinite}
 @keyframes l17{0%,20.88%{opacity:0}21.32%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l17{animation:l17 34.0s linear infinite}
 @keyframes l18{0%,21.24%{opacity:0}21.68%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l18{animation:l18 34.0s linear infinite}
 @keyframes l19{0%,21.59%{opacity:0}22.03%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l19{animation:l19 34.0s linear infinite}
-@keyframes l20{0%,21.94%{opacity:0}21.97%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l20{0%,21.94%{opacity:0}22.38%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l20{animation:l20 34.0s linear infinite}
-@keyframes c20{0%,21.94%{transform:translateX(0);animation-timing-function:steps(14)}23.38%,100%{transform:translateX(124.4px)}}
-.c20{animation:c20 34.0s infinite}
-@keyframes k20{0%,21.94%{opacity:0;transform:translateX(0);animation-timing-function:steps(14)}21.97%{opacity:1;transform:translateX(0);animation-timing-function:steps(14)}23.38%{opacity:1;transform:translateX(120.4px)}23.41%,100%{opacity:0;transform:translateX(120.4px)}}
-.k20{animation:k20 34.0s infinite}
-@keyframes l21{0%,24.41%{opacity:0}24.85%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l21{0%,22.29%{opacity:0}22.32%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l21{animation:l21 34.0s linear infinite}
-@keyframes l22{0%,24.76%{opacity:0}24.79%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes c21{0%,22.29%{transform:translateX(0);animation-timing-function:steps(14)}23.74%,100%{transform:translateX(124.4px)}}
+.c21{animation:c21 34.0s infinite}
+@keyframes k21{0%,22.29%{opacity:0;transform:translateX(0);animation-timing-function:steps(14)}22.32%{opacity:1;transform:translateX(0);animation-timing-function:steps(14)}23.74%{opacity:1;transform:translateX(120.4px)}23.76%,100%{opacity:0;transform:translateX(120.4px)}}
+.k21{animation:k21 34.0s infinite}
+@keyframes l22{0%,24.76%{opacity:0}25.21%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l22{animation:l22 34.0s linear infinite}
-@keyframes c22{0%,24.76%{transform:translateX(0);animation-timing-function:steps(53)}30.22%,100%{transform:translateX(459.8px)}}
-.c22{animation:c22 34.0s infinite}
-@keyframes k22{0%,24.76%{opacity:0;transform:translateX(0);animation-timing-function:steps(53)}24.79%{opacity:1;transform:translateX(0);animation-timing-function:steps(53)}30.22%{opacity:1;transform:translateX(455.8px)}30.25%,100%{opacity:0;transform:translateX(455.8px)}}
-.k22{animation:k22 34.0s infinite}
-@keyframes l23{0%,31.25%{opacity:0}31.69%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l23{0%,25.12%{opacity:0}25.15%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l23{animation:l23 34.0s linear infinite}
+@keyframes c23{0%,25.12%{transform:translateX(0);animation-timing-function:steps(53)}30.57%,100%{transform:translateX(459.8px)}}
+.c23{animation:c23 34.0s infinite}
+@keyframes k23{0%,25.12%{opacity:0;transform:translateX(0);animation-timing-function:steps(53)}25.15%{opacity:1;transform:translateX(0);animation-timing-function:steps(53)}30.57%{opacity:1;transform:translateX(455.8px)}30.60%,100%{opacity:0;transform:translateX(455.8px)}}
+.k23{animation:k23 34.0s infinite}
 @keyframes l24{0%,31.60%{opacity:0}32.04%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l24{animation:l24 34.0s linear infinite}
 @keyframes l25{0%,31.96%{opacity:0}32.40%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l25{animation:l25 34.0s linear infinite}
-@keyframes l26{0%,32.31%{opacity:0}32.34%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l26{0%,32.31%{opacity:0}32.75%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l26{animation:l26 34.0s linear infinite}
-@keyframes c26{0%,32.31%{transform:translateX(0);animation-timing-function:steps(48)}37.25%,100%{transform:translateX(416.8px)}}
-.c26{animation:c26 34.0s infinite}
-@keyframes k26{0%,32.31%{opacity:0;transform:translateX(0);animation-timing-function:steps(48)}32.34%{opacity:1;transform:translateX(0);animation-timing-function:steps(48)}37.25%{opacity:1;transform:translateX(412.8px)}37.28%,100%{opacity:0;transform:translateX(412.8px)}}
-.k26{animation:k26 34.0s infinite}
-@keyframes l27{0%,38.28%{opacity:0}38.72%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l27{0%,32.66%{opacity:0}32.69%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l27{animation:l27 34.0s linear infinite}
-@keyframes l28{0%,38.63%{opacity:0}38.66%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes c27{0%,32.66%{transform:translateX(0);animation-timing-function:steps(48)}37.60%,100%{transform:translateX(416.8px)}}
+.c27{animation:c27 34.0s infinite}
+@keyframes k27{0%,32.66%{opacity:0;transform:translateX(0);animation-timing-function:steps(48)}32.69%{opacity:1;transform:translateX(0);animation-timing-function:steps(48)}37.60%{opacity:1;transform:translateX(412.8px)}37.63%,100%{opacity:0;transform:translateX(412.8px)}}
+.k27{animation:k27 34.0s infinite}
+@keyframes l28{0%,38.63%{opacity:0}39.07%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l28{animation:l28 34.0s linear infinite}
-@keyframes c28{0%,38.63%{transform:translateX(0);animation-timing-function:steps(42)}42.96%,100%{transform:translateX(365.2px)}}
-.c28{animation:c28 34.0s infinite}
-@keyframes k28{0%,38.63%{opacity:0;transform:translateX(0);animation-timing-function:steps(42)}38.66%{opacity:1;transform:translateX(0);animation-timing-function:steps(42)}42.96%{opacity:1;transform:translateX(361.2px)}42.99%,100%{opacity:0;transform:translateX(361.2px)}}
-.k28{animation:k28 34.0s infinite}
-@keyframes l29{0%,43.99%{opacity:0}44.43%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l29{0%,38.99%{opacity:0}39.01%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l29{animation:l29 34.0s linear infinite}
+@keyframes c29{0%,38.99%{transform:translateX(0);animation-timing-function:steps(42)}43.31%,100%{transform:translateX(365.2px)}}
+.c29{animation:c29 34.0s infinite}
+@keyframes k29{0%,38.99%{opacity:0;transform:translateX(0);animation-timing-function:steps(42)}39.01%{opacity:1;transform:translateX(0);animation-timing-function:steps(42)}43.31%{opacity:1;transform:translateX(361.2px)}43.34%,100%{opacity:0;transform:translateX(361.2px)}}
+.k29{animation:k29 34.0s infinite}
 @keyframes l30{0%,44.34%{opacity:0}44.78%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l30{animation:l30 34.0s linear infinite}
-@keyframes l31{0%,44.69%{opacity:0}44.72%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l31{0%,44.69%{opacity:0}45.13%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l31{animation:l31 34.0s linear infinite}
-@keyframes c31{0%,44.69%{transform:translateX(0);animation-timing-function:steps(83)}53.24%,100%{transform:translateX(717.8px)}}
-.c31{animation:c31 34.0s infinite}
-@keyframes k31{0%,44.69%{opacity:0;transform:translateX(0);animation-timing-function:steps(83)}44.72%{opacity:1;transform:translateX(0);animation-timing-function:steps(83)}53.24%{opacity:1;transform:translateX(713.8px)}53.26%,100%{opacity:0;transform:translateX(713.8px)}}
-.k31{animation:k31 34.0s infinite}
-@keyframes l32{0%,54.26%{opacity:0}54.71%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l32{0%,45.04%{opacity:0}45.07%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l32{animation:l32 34.0s linear infinite}
+@keyframes c32{0%,45.04%{transform:translateX(0);animation-timing-function:steps(83)}53.59%,100%{transform:translateX(717.8px)}}
+.c32{animation:c32 34.0s infinite}
+@keyframes k32{0%,45.04%{opacity:0;transform:translateX(0);animation-timing-function:steps(83)}45.07%{opacity:1;transform:translateX(0);animation-timing-function:steps(83)}53.59%{opacity:1;transform:translateX(713.8px)}53.62%,100%{opacity:0;transform:translateX(713.8px)}}
+.k32{animation:k32 34.0s infinite}
 @keyframes l33{0%,54.62%{opacity:0}55.06%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l33{animation:l33 34.0s linear infinite}
-@keyframes l34{0%,54.97%{opacity:0}55.00%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l34{0%,54.97%{opacity:0}55.41%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l34{animation:l34 34.0s linear infinite}
-@keyframes c34{0%,54.97%{transform:translateX(0);animation-timing-function:steps(43)}59.40%,100%{transform:translateX(373.8px)}}
-.c34{animation:c34 34.0s infinite}
-@keyframes k34{0%,54.97%{opacity:0;transform:translateX(0);animation-timing-function:steps(43)}55.00%{opacity:1;transform:translateX(0);animation-timing-function:steps(43)}59.40%{opacity:1;transform:translateX(369.8px)}59.43%,100%{opacity:0;transform:translateX(369.8px)}}
-.k34{animation:k34 34.0s infinite}
-@keyframes l35{0%,60.43%{opacity:0}60.87%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l35{0%,55.32%{opacity:0}55.35%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l35{animation:l35 34.0s linear infinite}
+@keyframes c35{0%,55.32%{transform:translateX(0);animation-timing-function:steps(43)}59.75%,100%{transform:translateX(373.8px)}}
+.c35{animation:c35 34.0s infinite}
+@keyframes k35{0%,55.32%{opacity:0;transform:translateX(0);animation-timing-function:steps(43)}55.35%{opacity:1;transform:translateX(0);animation-timing-function:steps(43)}59.75%{opacity:1;transform:translateX(369.8px)}59.78%,100%{opacity:0;transform:translateX(369.8px)}}
+.k35{animation:k35 34.0s infinite}
 @keyframes l36{0%,60.78%{opacity:0}61.22%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l36{animation:l36 34.0s linear infinite}
-@keyframes l37{0%,61.13%{opacity:0}61.16%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l37{0%,61.13%{opacity:0}61.57%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l37{animation:l37 34.0s linear infinite}
-@keyframes c37{0%,61.13%{transform:translateX(0);animation-timing-function:steps(65)}67.82%,100%{transform:translateX(563.0px)}}
-.c37{animation:c37 34.0s infinite}
-@keyframes k37{0%,61.13%{opacity:0;transform:translateX(0);animation-timing-function:steps(65)}61.16%{opacity:1;transform:translateX(0);animation-timing-function:steps(65)}67.82%{opacity:1;transform:translateX(559.0px)}67.85%,100%{opacity:0;transform:translateX(559.0px)}}
-.k37{animation:k37 34.0s infinite}
-@keyframes l38{0%,68.85%{opacity:0}69.29%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes l38{0%,61.49%{opacity:0}61.51%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l38{animation:l38 34.0s linear infinite}
-@keyframes l39{0%,69.21%{opacity:0}69.24%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+@keyframes c38{0%,61.49%{transform:translateX(0);animation-timing-function:steps(65)}68.18%,100%{transform:translateX(563.0px)}}
+.c38{animation:c38 34.0s infinite}
+@keyframes k38{0%,61.49%{opacity:0;transform:translateX(0);animation-timing-function:steps(65)}61.51%{opacity:1;transform:translateX(0);animation-timing-function:steps(65)}68.18%{opacity:1;transform:translateX(559.0px)}68.21%,100%{opacity:0;transform:translateX(559.0px)}}
+.k38{animation:k38 34.0s infinite}
+@keyframes l39{0%,69.21%{opacity:0}69.65%,97.65%{opacity:1}98.53%,100%{opacity:0}}
 .l39{animation:l39 34.0s linear infinite}
+@keyframes l40{0%,69.56%{opacity:0}69.59%,97.65%{opacity:1}98.53%,100%{opacity:0}}
+.l40{animation:l40 34.0s linear infinite}
 .blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
-@keyframes scroll{0%{transform:translateY(0)}21.94%{transform:translateY(0px)}22.38%{transform:translateY(-24px)}24.41%{transform:translateY(-24px)}24.85%{transform:translateY(-48px)}24.76%{transform:translateY(-48px)}25.21%{transform:translateY(-72px)}31.25%{transform:translateY(-72px)}31.69%{transform:translateY(-96px)}31.60%{transform:translateY(-96px)}32.04%{transform:translateY(-120px)}31.96%{transform:translateY(-120px)}32.40%{transform:translateY(-144px)}32.31%{transform:translateY(-144px)}32.75%{transform:translateY(-168px)}38.28%{transform:translateY(-168px)}38.72%{transform:translateY(-192px)}38.63%{transform:translateY(-192px)}39.07%{transform:translateY(-216px)}43.99%{transform:translateY(-216px)}44.43%{transform:translateY(-240px)}44.34%{transform:translateY(-240px)}44.78%{transform:translateY(-264px)}44.69%{transform:translateY(-264px)}45.13%{transform:translateY(-288px)}54.26%{transform:translateY(-288px)}54.71%{transform:translateY(-312px)}54.62%{transform:translateY(-312px)}55.06%{transform:translateY(-336px)}54.97%{transform:translateY(-336px)}55.41%{transform:translateY(-360px)}60.43%{transform:translateY(-360px)}60.87%{transform:translateY(-384px)}60.78%{transform:translateY(-384px)}61.22%{transform:translateY(-408px)}61.13%{transform:translateY(-408px)}61.57%{transform:translateY(-432px)}68.85%{transform:translateY(-432px)}69.29%{transform:translateY(-456px)}69.21%{transform:translateY(-456px)}69.65%{transform:translateY(-480px)}98.53%{transform:translateY(-480px)}98.68%,100%{transform:translateY(0)}}.scroll{animation:scroll 34.0s linear infinite}
+@keyframes scroll{0%{transform:translateY(0)}21.94%{transform:translateY(0px)}22.38%{transform:translateY(-24px)}22.29%{transform:translateY(-24px)}22.74%{transform:translateY(-48px)}24.76%{transform:translateY(-48px)}25.21%{transform:translateY(-72px)}25.12%{transform:translateY(-72px)}25.56%{transform:translateY(-96px)}31.60%{transform:translateY(-96px)}32.04%{transform:translateY(-120px)}31.96%{transform:translateY(-120px)}32.40%{transform:translateY(-144px)}32.31%{transform:translateY(-144px)}32.75%{transform:translateY(-168px)}32.66%{transform:translateY(-168px)}33.10%{transform:translateY(-192px)}38.63%{transform:translateY(-192px)}39.07%{transform:translateY(-216px)}38.99%{transform:translateY(-216px)}39.43%{transform:translateY(-240px)}44.34%{transform:translateY(-240px)}44.78%{transform:translateY(-264px)}44.69%{transform:translateY(-264px)}45.13%{transform:translateY(-288px)}45.04%{transform:translateY(-288px)}45.49%{transform:translateY(-312px)}54.62%{transform:translateY(-312px)}55.06%{transform:translateY(-336px)}54.97%{transform:translateY(-336px)}55.41%{transform:translateY(-360px)}55.32%{transform:translateY(-360px)}55.76%{transform:translateY(-384px)}60.78%{transform:translateY(-384px)}61.22%{transform:translateY(-408px)}61.13%{transform:translateY(-408px)}61.57%{transform:translateY(-432px)}61.49%{transform:translateY(-432px)}61.93%{transform:translateY(-456px)}69.21%{transform:translateY(-456px)}69.65%{transform:translateY(-480px)}69.56%{transform:translateY(-480px)}70.00%{transform:translateY(-504px)}98.53%{transform:translateY(-504px)}98.68%,100%{transform:translateY(0)}}.scroll{animation:scroll 34.0s linear infinite}
 </style>
 <rect x="0.5" y="0.5" width="899" height="569" rx="10" fill="#0d1117" stroke="#30363d"/>
 <path d="M10 0h880a10 10 0 0 1 10 10v24H0V10A10 10 0 0 1 10 0z" fill="#161b22"/>
@@ -156,58 +158,59 @@ text{font-family:'Fira Code','JetBrains Mono','SF Mono',Menlo,Consolas,'Liberati
 <text class="l5" x="28" y="190" xml:space="preserve"><tspan fill="#ffbd2e">[gold] </tspan><tspan fill="#c9d1d9">IYIA 2023   </tspan><tspan fill="#58a6ff">linebot-thermoguard     </tspan><tspan fill="#7d8590">heat-index alerts via LINE</tspan></text>
 <text class="l6" x="28" y="214" xml:space="preserve"><tspan fill="#ffbd2e">[gold] </tspan><tspan fill="#c9d1d9">IYIA 2022   </tspan><tspan fill="#58a6ff">smart-iot-calamity      </tspan><tspan fill="#7d8590">disaster early-warning &#183; lora</tspan></text>
 <text class="l7" x="28" y="238" xml:space="preserve"><tspan fill="#f85149">[ctf]  </tspan><tspan fill="#c9d1d9">Youth Cyber Bootcamp 2025  </tspan><tspan fill="#f85149">onsite finalist #23</tspan></text>
-<text class="l8" x="28" y="262"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">ls ./projects --pinned</tspan></text>
-<rect class="c8" x="45.2" y="247" width="205.2" height="20" fill="#0d1117"/>
-<rect class="k8" x="45.2" y="249" width="8" height="16" fill="#c9d1d9"/>
-<text class="l9" x="28" y="286" xml:space="preserve"><tspan fill="#58a6ff">air-defense-radar-sim          </tspan><tspan fill="#7d8590">python &#183; pygame</tspan></text>
-<text class="l10" x="28" y="310" xml:space="preserve"><tspan fill="#58a6ff">cubesat-ground-station         </tspan><tspan fill="#7d8590">python &#183; lora &#183; balloon flight</tspan></text>
-<text class="l11" x="28" y="334" xml:space="preserve"><tspan fill="#58a6ff">packet-tracer-discord-presence </tspan><tspan fill="#7d8590">python</tspan></text>
-<text class="l12" x="28" y="358"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">gh stats --last-year</tspan></text>
-<rect class="c12" x="45.2" y="343" width="188.0" height="20" fill="#0d1117"/>
-<rect class="k12" x="45.2" y="345" width="8" height="16" fill="#c9d1d9"/>
-<text class="l13" x="28" y="382" xml:space="preserve"><tspan fill="#7d8590">stars </tspan><tspan fill="#ffbd2e">3</tspan><tspan fill="#7d8590">   commits </tspan><tspan fill="#39d353">858</tspan><tspan fill="#7d8590">   prs </tspan><tspan fill="#58a6ff">4</tspan><tspan fill="#7d8590">   issues </tspan><tspan fill="#58a6ff">2</tspan><tspan fill="#7d8590">   contributions </tspan><tspan fill="#39d353">880</tspan></text>
-<text class="l14" x="28" y="406" xml:space="preserve"><tspan fill="#7d8590">streak </tspan><tspan fill="#f85149">1d</tspan><tspan fill="#7d8590"> current</tspan><tspan fill="#7d8590">   </tspan><tspan fill="#ffbd2e">6d</tspan><tspan fill="#7d8590"> longest</tspan></text>
-<text class="l15" x="28" y="430"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">gh langs --top 4</tspan></text>
-<rect class="c15" x="45.2" y="415" width="153.6" height="20" fill="#0d1117"/>
-<rect class="k15" x="45.2" y="417" width="8" height="16" fill="#c9d1d9"/>
-<text class="l16" x="28" y="454" xml:space="preserve"><tspan fill="#c9d1d9">Python      </tspan><tspan fill="#3572A5">&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;</tspan><tspan fill="#30363d">&#9617;&#9617;</tspan><tspan fill="#7d8590">  93.2%</tspan></text>
-<text class="l17" x="28" y="478" xml:space="preserve"><tspan fill="#c9d1d9">JavaScript  </tspan><tspan fill="#f1e05a">&#9608;</tspan><tspan fill="#30363d">&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;</tspan><tspan fill="#7d8590">   2.3%</tspan></text>
-<text class="l18" x="28" y="502" xml:space="preserve"><tspan fill="#c9d1d9">PowerShell  </tspan><tspan fill="#012456">&#9608;</tspan><tspan fill="#30363d">&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;</tspan><tspan fill="#7d8590">   2.1%</tspan></text>
-<text class="l19" x="28" y="526" xml:space="preserve"><tspan fill="#c9d1d9">HTML        </tspan><tspan fill="#e34c26">&#9608;</tspan><tspan fill="#30363d">&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;</tspan><tspan fill="#7d8590">   1.0%</tspan></text>
-<text class="l20" x="28" y="550"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">cd ~/lab &amp;&amp; ls</tspan></text>
-<rect class="c20" x="45.2" y="535" width="136.4" height="20" fill="#0d1117"/>
-<rect class="k20" x="45.2" y="537" width="8" height="16" fill="#c9d1d9"/>
-<text class="l21" x="28" y="574" xml:space="preserve"><tspan fill="#58a6ff">osint/  network/  forensics/  iot/  reports/</tspan></text>
-<text class="l22" x="28" y="598"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">subfinder -d corp.example -silent | httpx -sc -silent</tspan></text>
-<rect class="c22" x="45.2" y="583" width="471.8" height="20" fill="#0d1117"/>
-<rect class="k22" x="45.2" y="585" width="8" height="16" fill="#c9d1d9"/>
-<text class="l23" x="28" y="622" xml:space="preserve"><tspan fill="#c9d1d9">https://www.corp.example </tspan><tspan fill="#39d353">[200]</tspan></text>
-<text class="l24" x="28" y="646" xml:space="preserve"><tspan fill="#c9d1d9">https://vpn.corp.example </tspan><tspan fill="#ffbd2e">[302]</tspan></text>
-<text class="l25" x="28" y="670" xml:space="preserve"><tspan fill="#c9d1d9">https://dev.corp.example </tspan><tspan fill="#f85149">[403]</tspan><tspan fill="#f85149">   &#8592; staging exposed</tspan></text>
-<text class="l26" x="28" y="694"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">theHarvester -d corp.example -b crtsh,duckduckgo</tspan></text>
-<rect class="c26" x="45.2" y="679" width="428.8" height="20" fill="#0d1117"/>
-<rect class="k26" x="45.2" y="681" width="8" height="16" fill="#c9d1d9"/>
-<text class="l27" x="28" y="718" xml:space="preserve"><tspan fill="#7d8590">[*] hosts found: </tspan><tspan fill="#58a6ff">14</tspan><tspan fill="#7d8590">   [*] emails found: </tspan><tspan fill="#58a6ff">6</tspan><tspan fill="#ffbd2e">   &#8592; phishing surface</tspan></text>
-<text class="l28" x="28" y="742"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">nmap -sV -T4 --top-ports 100 10.10.10.0/28</tspan></text>
-<rect class="c28" x="45.2" y="727" width="377.2" height="20" fill="#0d1117"/>
-<rect class="k28" x="45.2" y="729" width="8" height="16" fill="#c9d1d9"/>
-<text class="l29" x="28" y="766" xml:space="preserve"><tspan fill="#58a6ff">10.10.10.5    </tspan><tspan fill="#c9d1d9">22/ssh  445/smb   </tspan><tspan fill="#f85149">&#8592; smbv1 enabled</tspan></text>
-<text class="l30" x="28" y="790" xml:space="preserve"><tspan fill="#58a6ff">10.10.10.42   </tspan><tspan fill="#c9d1d9">80/http  1883/mqtt </tspan><tspan fill="#ffbd2e">&#8592; iot broker</tspan></text>
-<text class="l31" x="28" y="814"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">tshark -r capture.pcap -Y dns -T fields -e dns.qry.name | sort | uniq -c | sort -rn</tspan></text>
-<rect class="c31" x="45.2" y="799" width="729.8" height="20" fill="#0d1117"/>
-<rect class="k31" x="45.2" y="801" width="8" height="16" fill="#c9d1d9"/>
-<text class="l32" x="28" y="838" xml:space="preserve"><tspan fill="#c9d1d9">    288 upd4te-cdn.example   </tspan><tspan fill="#f85149">&#8592; beacon every 60s</tspan></text>
-<text class="l33" x="28" y="862" xml:space="preserve"><tspan fill="#7d8590">     41 corp.example</tspan></text>
-<text class="l34" x="28" y="886"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">mosquitto_sub -h 10.10.10.42 -t &#x27;#&#x27; -v -C 1</tspan></text>
-<rect class="c34" x="45.2" y="871" width="385.8" height="20" fill="#0d1117"/>
-<rect class="k34" x="45.2" y="873" width="8" height="16" fill="#c9d1d9"/>
-<text class="l35" x="28" y="910" xml:space="preserve"><tspan fill="#58a6ff">sensors/seismic/pga  </tspan><tspan fill="#c9d1d9">0.02</tspan><tspan fill="#f85149">   &#8592; no auth required</tspan></text>
-<text class="l36" x="28" y="934" xml:space="preserve"><tspan fill="#f85149">[high] </tspan><tspan fill="#c9d1d9">dns beaconing &#183; smbv1 &#183; anonymous mqtt &#183; exposed staging</tspan></text>
-<text class="l37" x="28" y="958"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">git commit -m &quot;report: osint + network findings for corp.example&quot;</tspan></text>
-<rect class="c37" x="45.2" y="943" width="575.0" height="20" fill="#0d1117"/>
-<rect class="k37" x="45.2" y="945" width="8" height="16" fill="#c9d1d9"/>
-<text class="l38" x="28" y="982" xml:space="preserve"><tspan fill="#7d8590">[main 9e1d4b7] report: osint + network findings for corp.example</tspan></text>
-<text class="l39" x="28" y="1006"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9"></tspan></text>
-<g class="l39"><rect class="blink" x="45.2" y="993" width="8" height="16" fill="#c9d1d9"/></g>
+<text class="l8" x="28" y="262" xml:space="preserve"><tspan fill="#58a6ff">[ml]   </tspan><tspan fill="#c9d1d9">aihack Thailand 2026       </tspan><tspan fill="#7d8590">credit-default prediction &#183; lead author</tspan></text>
+<text class="l9" x="28" y="286"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">ls ./projects --pinned</tspan></text>
+<rect class="c9" x="45.2" y="271" width="205.2" height="20" fill="#0d1117"/>
+<rect class="k9" x="45.2" y="273" width="8" height="16" fill="#c9d1d9"/>
+<text class="l10" x="28" y="310" xml:space="preserve"><tspan fill="#58a6ff">air-defense-radar-sim          </tspan><tspan fill="#7d8590">python &#183; pygame</tspan></text>
+<text class="l11" x="28" y="334" xml:space="preserve"><tspan fill="#58a6ff">cubesat-ground-station         </tspan><tspan fill="#7d8590">python &#183; lora &#183; balloon flight</tspan></text>
+<text class="l12" x="28" y="358" xml:space="preserve"><tspan fill="#58a6ff">packet-tracer-discord-presence </tspan><tspan fill="#7d8590">python</tspan></text>
+<text class="l13" x="28" y="382"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">gh stats --last-year</tspan></text>
+<rect class="c13" x="45.2" y="367" width="188.0" height="20" fill="#0d1117"/>
+<rect class="k13" x="45.2" y="369" width="8" height="16" fill="#c9d1d9"/>
+<text class="l14" x="28" y="406" xml:space="preserve"><tspan fill="#7d8590">stars </tspan><tspan fill="#ffbd2e">3</tspan><tspan fill="#7d8590">   commits </tspan><tspan fill="#39d353">862</tspan><tspan fill="#7d8590">   prs </tspan><tspan fill="#58a6ff">5</tspan><tspan fill="#7d8590">   issues </tspan><tspan fill="#58a6ff">2</tspan><tspan fill="#7d8590">   contributions </tspan><tspan fill="#39d353">886</tspan></text>
+<text class="l15" x="28" y="430" xml:space="preserve"><tspan fill="#7d8590">streak </tspan><tspan fill="#f85149">1d</tspan><tspan fill="#7d8590"> current</tspan><tspan fill="#7d8590">   </tspan><tspan fill="#ffbd2e">6d</tspan><tspan fill="#7d8590"> longest</tspan></text>
+<text class="l16" x="28" y="454"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">gh langs --top 4</tspan></text>
+<rect class="c16" x="45.2" y="439" width="153.6" height="20" fill="#0d1117"/>
+<rect class="k16" x="45.2" y="441" width="8" height="16" fill="#c9d1d9"/>
+<text class="l17" x="28" y="478" xml:space="preserve"><tspan fill="#c9d1d9">Python      </tspan><tspan fill="#3572A5">&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;</tspan><tspan fill="#30363d">&#9617;&#9617;</tspan><tspan fill="#7d8590">  93.2%</tspan></text>
+<text class="l18" x="28" y="502" xml:space="preserve"><tspan fill="#c9d1d9">JavaScript  </tspan><tspan fill="#f1e05a">&#9608;</tspan><tspan fill="#30363d">&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;</tspan><tspan fill="#7d8590">   2.3%</tspan></text>
+<text class="l19" x="28" y="526" xml:space="preserve"><tspan fill="#c9d1d9">PowerShell  </tspan><tspan fill="#012456">&#9608;</tspan><tspan fill="#30363d">&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;</tspan><tspan fill="#7d8590">   2.1%</tspan></text>
+<text class="l20" x="28" y="550" xml:space="preserve"><tspan fill="#c9d1d9">HTML        </tspan><tspan fill="#e34c26">&#9608;</tspan><tspan fill="#30363d">&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;</tspan><tspan fill="#7d8590">   1.0%</tspan></text>
+<text class="l21" x="28" y="574"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">cd ~/lab &amp;&amp; ls</tspan></text>
+<rect class="c21" x="45.2" y="559" width="136.4" height="20" fill="#0d1117"/>
+<rect class="k21" x="45.2" y="561" width="8" height="16" fill="#c9d1d9"/>
+<text class="l22" x="28" y="598" xml:space="preserve"><tspan fill="#58a6ff">osint/  network/  forensics/  iot/  reports/</tspan></text>
+<text class="l23" x="28" y="622"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">subfinder -d corp.example -silent | httpx -sc -silent</tspan></text>
+<rect class="c23" x="45.2" y="607" width="471.8" height="20" fill="#0d1117"/>
+<rect class="k23" x="45.2" y="609" width="8" height="16" fill="#c9d1d9"/>
+<text class="l24" x="28" y="646" xml:space="preserve"><tspan fill="#c9d1d9">https://www.corp.example </tspan><tspan fill="#39d353">[200]</tspan></text>
+<text class="l25" x="28" y="670" xml:space="preserve"><tspan fill="#c9d1d9">https://vpn.corp.example </tspan><tspan fill="#ffbd2e">[302]</tspan></text>
+<text class="l26" x="28" y="694" xml:space="preserve"><tspan fill="#c9d1d9">https://dev.corp.example </tspan><tspan fill="#f85149">[403]</tspan><tspan fill="#f85149">   &#8592; staging exposed</tspan></text>
+<text class="l27" x="28" y="718"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">theHarvester -d corp.example -b crtsh,duckduckgo</tspan></text>
+<rect class="c27" x="45.2" y="703" width="428.8" height="20" fill="#0d1117"/>
+<rect class="k27" x="45.2" y="705" width="8" height="16" fill="#c9d1d9"/>
+<text class="l28" x="28" y="742" xml:space="preserve"><tspan fill="#7d8590">[*] hosts found: </tspan><tspan fill="#58a6ff">14</tspan><tspan fill="#7d8590">   [*] emails found: </tspan><tspan fill="#58a6ff">6</tspan><tspan fill="#ffbd2e">   &#8592; phishing surface</tspan></text>
+<text class="l29" x="28" y="766"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">nmap -sV -T4 --top-ports 100 10.10.10.0/28</tspan></text>
+<rect class="c29" x="45.2" y="751" width="377.2" height="20" fill="#0d1117"/>
+<rect class="k29" x="45.2" y="753" width="8" height="16" fill="#c9d1d9"/>
+<text class="l30" x="28" y="790" xml:space="preserve"><tspan fill="#58a6ff">10.10.10.5    </tspan><tspan fill="#c9d1d9">22/ssh  445/smb   </tspan><tspan fill="#f85149">&#8592; smbv1 enabled</tspan></text>
+<text class="l31" x="28" y="814" xml:space="preserve"><tspan fill="#58a6ff">10.10.10.42   </tspan><tspan fill="#c9d1d9">80/http  1883/mqtt </tspan><tspan fill="#ffbd2e">&#8592; iot broker</tspan></text>
+<text class="l32" x="28" y="838"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">tshark -r capture.pcap -Y dns -T fields -e dns.qry.name | sort | uniq -c | sort -rn</tspan></text>
+<rect class="c32" x="45.2" y="823" width="729.8" height="20" fill="#0d1117"/>
+<rect class="k32" x="45.2" y="825" width="8" height="16" fill="#c9d1d9"/>
+<text class="l33" x="28" y="862" xml:space="preserve"><tspan fill="#c9d1d9">    288 upd4te-cdn.example   </tspan><tspan fill="#f85149">&#8592; beacon every 60s</tspan></text>
+<text class="l34" x="28" y="886" xml:space="preserve"><tspan fill="#7d8590">     41 corp.example</tspan></text>
+<text class="l35" x="28" y="910"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">mosquitto_sub -h 10.10.10.42 -t &#x27;#&#x27; -v -C 1</tspan></text>
+<rect class="c35" x="45.2" y="895" width="385.8" height="20" fill="#0d1117"/>
+<rect class="k35" x="45.2" y="897" width="8" height="16" fill="#c9d1d9"/>
+<text class="l36" x="28" y="934" xml:space="preserve"><tspan fill="#58a6ff">sensors/seismic/pga  </tspan><tspan fill="#c9d1d9">0.02</tspan><tspan fill="#f85149">   &#8592; no auth required</tspan></text>
+<text class="l37" x="28" y="958" xml:space="preserve"><tspan fill="#f85149">[high] </tspan><tspan fill="#c9d1d9">dns beaconing &#183; smbv1 &#183; anonymous mqtt &#183; exposed staging</tspan></text>
+<text class="l38" x="28" y="982"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">git commit -m &quot;report: osint + network findings for corp.example&quot;</tspan></text>
+<rect class="c38" x="45.2" y="967" width="575.0" height="20" fill="#0d1117"/>
+<rect class="k38" x="45.2" y="969" width="8" height="16" fill="#c9d1d9"/>
+<text class="l39" x="28" y="1006" xml:space="preserve"><tspan fill="#7d8590">[main 9e1d4b7] report: osint + network findings for corp.example</tspan></text>
+<text class="l40" x="28" y="1030"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9"></tspan></text>
+<g class="l40"><rect class="blink" x="45.2" y="1017" width="8" height="16" fill="#c9d1d9"/></g>
 </g></g>
 </svg>

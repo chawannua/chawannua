@@ -33,6 +33,7 @@ PROFILE = [
     ("out", [("[gold] ", "yellow"), ("IYIA 2023   ", "fg"), ("linebot-thermoguard     ", "cyan"), ("heat-index alerts via LINE", "dim")]),
     ("out", [("[gold] ", "yellow"), ("IYIA 2022   ", "fg"), ("smart-iot-calamity      ", "cyan"), ("disaster early-warning · lora", "dim")]),
     ("out", [("[ctf]  ", "red"), ("Youth Cyber Bootcamp 2025  ", "fg"), ("onsite finalist #23", "purple")]),
+    ("out", [("[ml]   ", "cyan"), ("aihack Thailand 2026       ", "fg"), ("credit-default prediction · lead author", "dim")]),
     ("cmd", "ls ./projects --pinned"),
     ("out", [("air-defense-radar-sim          ", "cyan"), ("python · pygame", "dim")]),
     ("out", [("cubesat-ground-station         ", "cyan"), ("python · lora · balloon flight", "dim")]),

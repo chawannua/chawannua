@@ -13,6 +13,7 @@
   * *2023*: **Linebot-ThermoGuard** – Core developer, Astra Team (Assumption College): built the ESP32 firmware, MQTT link and LINE bot with automated heat-risk broadcasts (everything except the website and Google Sheets logging)
   * *2022*: **Smart IoT Calamity Sentinel** – ESP32 disaster early-warning node with a Blynk dashboard and LoRa broadcast
 * 🛡️ **Onsite Finalist – 23rd in Final CTF** – Youth Cyber Bootcamp 2025 (*Cybersecurity Center of Excellence · Defence Cyber Command, Royal Thai Armed Forces HQ*)
+* 🤖 **aihack Thailand 2026** – AIFUL 12-Month Default Prediction track · Lead author: built the end-to-end ML pipeline (pre-registered paired-fold validation, label-free peer-deviation features, TabICL + GBDT rank ensemble) and wrote the technical report
 
 ### 🛠️ Technical Arsenal
 
@@ -39,6 +40,14 @@
 ![Pygame](https://img.shields.io/badge/Pygame-000000?style=for-the-badge&logo=pygame&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
+**Machine Learning**<br/>
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Optuna](https://img.shields.io/badge/Optuna-2C4B8A?style=for-the-badge)
 
 **DevOps & Tools**<br/>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
