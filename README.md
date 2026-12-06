@@ -6,11 +6,15 @@
   <h2>Systems • IoT & Embedded Hardware • Cybersecurity & OSINT</h2>
 </div>
 
+<p align="center">
+  <img src="./chawannua-terminal.svg" width="900" alt="chawannua terminal: whoami, focus, honors and pinned projects" />
+</p>
+
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=chawannua&show_icons=true&theme=tokyonight&hide_border=true" alt="chawannua's GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=chawannua&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://readmewidgets.dev/chawannua/github-stats?v=1" alt="GitHub Stats" />
+  <img src="https://readmewidgets.dev/chawannua/top-languages?v=1" alt="Top Languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=chawannua&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
