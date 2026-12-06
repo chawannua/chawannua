@@ -10,7 +10,7 @@
 
 ### 🏆 Key Verified Honors
 * 🥇 **2× Gold Medalist** – International Innovation Competition (*Indonesia Inventors Day - IYIA 2022 & 2023*)
-  * *2023*: **Linebot-ThermoGuard** (Heat Index thermal safety & automated LINE alerts)
+  * *2023*: **Linebot-ThermoGuard** – Lead developer, Astra Team (Assumption College). Heatstroke-prevention system: ESP32 sensor stations + LINE bot with automated heat-risk broadcasts
   * *2022*: **Smart IoT Calamity Sentinel** (Multi-hazard environmental & seismic telemetry)
 * 🛡️ **Onsite Finalist – 23rd in Final CTF** – Youth Cyber Bootcamp 2025 (*Cybersecurity Center of Excellence · Defence Cyber Command, Royal Thai Armed Forces HQ*)
 
@@ -54,5 +54,5 @@
 | 📡 [air-defense-radar-sim](https://github.com/chawannua/air-defense-radar-sim) | Pygame-based Air Defense Radar Simulation | `Python` `Pygame` |
 | 🛰️ [cubesat-ground-station](https://github.com/chawannua/cubesat-ground-station) | Ground Station System for CubeSats | `C++` `Python` `Hardware` |
 | 🌪️ [Smart-IOT-calamity](https://github.com/chawannua/Smart-IOT-calamity) | 🥇 *Gold Medalist, IYIA 2022* - Multi-hazard telemetry | `C++` `ESP32` `IoT` |
-| 🔥 [Linebot-ThermoGuard](https://github.com/chawannua/Linebot-ThermoGuard) | 🥇 *Gold Medalist, IYIA 2023* - Heat Index thermal safety & LINE alerts | `Node.js` `ESP32` `IoT` |
+| 🔥 [Linebot-ThermoGuard](https://github.com/chawannua/Linebot-ThermoGuard) | 🥇 *Gold Medalist, IYIA 2023* · Lead developer, Astra Team. Heatstroke-prevention monitor: ESP32 stations track temperature, humidity, PM2.5 and heat index, log to Google Sheets, and a LINE bot answers live queries (`system1–3`, `risk level`). Every minute it checks each station's risk level (0–3) and, on change, broadcasts a LINE alert to all users and pushes `HEAT_ALERT` to the devices over MQTT. Webhooks are HMAC-SHA256 signature-verified | `Node.js` `Express` `ESP32` `MQTT` `LINE Messaging API` `Google Sheets` |
 
