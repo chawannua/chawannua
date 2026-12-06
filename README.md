@@ -7,18 +7,13 @@
 </div>
 
 <p align="center">
-  <img src="./chawannua-terminal.svg" width="900" alt="chawannua terminal: whoami, focus, honors and pinned projects" />
+  <img src="./chawannua-terminal.svg" width="900" alt="chawannua terminal: whoami, focus, honors, pinned projects and live GitHub stats" />
+</p>
+<p align="center">
+  <img src="./chawannua-redteam.svg" width="900" alt="lab session: nmap finds an MQTT broker, anonymous access confirmed with mosquitto_sub and tshark, report committed" />
 </p>
 
 <br/>
-
-<p align="center">
-  <img src="https://readmewidgets.dev/chawannua/github-stats?v=1" alt="GitHub Stats" />
-  <img src="https://readmewidgets.dev/chawannua/top-languages?v=1" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=chawannua&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
 
 ### 🏆 Key Verified Honors
 * 🥇 **2× Gold Medalist** – International Innovation Competition (*Indonesia Inventors Day - IYIA 2022 & 2023*)
