@@ -7,10 +7,7 @@
 </div>
 
 <p align="center">
-  <img src="./chawannua-terminal.svg" width="900" alt="chawannua terminal: whoami, focus, honors, pinned projects and live GitHub stats" />
-</p>
-<p align="center">
-  <img src="./chawannua-redteam.svg" width="900" alt="lab session: nmap finds an MQTT broker, anonymous access confirmed with mosquitto_sub and tshark, report committed" />
+  <img src="./chawannua-terminal.svg" width="900" alt="chawannua terminal: profile, honors, pinned projects, live GitHub stats and an IoT lab session" />
 </p>
 
 <br/>

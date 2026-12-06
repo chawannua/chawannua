@@ -1,6 +1,6 @@
 """Generate animated terminal SVGs for the GitHub profile README (GitHub dark palette).
 
-Run:  python make_terminal.py   -> chawannua-terminal.svg, chawannua-redteam.svg
+Run:  python make_terminal.py   -> chawannua-terminal.svg
 Live stats come from the GitHub GraphQL API. Token: $GITHUB_TOKEN / $GH_TOKEN, else `gh auth token`.
 A daily GitHub Action re-runs this so the numbers stay current.
 """
@@ -141,8 +141,11 @@ def stats_lines(s):
     return lines
 
 
-def build(lines, title, label, out, cycle):
-    H = TOP + LINE_H * len(lines) + 20
+def build(lines, title, label, out, cycle, rows=None):
+    """rows: visible line count; older lines scroll up when the session is longer than that."""
+    rows = rows or len(lines)
+    H = TOP + LINE_H * rows + 20
+    shows = []
     hide_at = cycle - 0.8   # everything fades out before the loop restarts
 
     def pct(t):
@@ -153,6 +156,7 @@ def build(lines, title, label, out, cycle):
     for i, (kind, content) in enumerate(lines):
         y = TOP + i * LINE_H
         show = t
+        shows.append(show)
         if kind in ("cmd", "prompt"):
             n = len(content)
             type_end = show + n * TYPE_SPEED
@@ -194,17 +198,34 @@ def build(lines, title, label, out, cycle):
     widest = max(len(c) + 2 if k == "cmd" else sum(len(s) for s, _ in c) for k, c in lines if k != "prompt")
     assert 28 + widest * CHAR_W < W - 20, f"{out}: a line is too wide ({widest} chars)"
 
+    scroll_css, feed_open, feed_close = "", "", ""
+    if len(lines) > rows:
+        # smooth scroll up one line each time a line appears past the last visible row
+        frames, off = ["0%{transform:translateY(0)}"], 0
+        for i in range(rows, len(lines)):
+            frames.append(f"{pct(shows[i])}{{transform:translateY({-off}px)}}")
+            off = (i - rows + 1) * LINE_H
+            frames.append(f"{pct(shows[i] + 0.15)}{{transform:translateY({-off}px)}}")
+        frames.append(f"{pct(hide_at + 0.3)}{{transform:translateY({-off}px)}}")
+        frames.append(f"{pct(hide_at + 0.35)},100%{{transform:translateY(0)}}")
+        scroll_css = "@keyframes scroll{" + "".join(frames) + "}" + f".scroll{{animation:scroll {cycle}s linear infinite}}"
+        feed_open = f'<clipPath id="feed"><rect x="0" y="36" width="{W}" height="{H - 44}"/></clipPath><g clip-path="url(#feed)"><g class="scroll">'
+        feed_close = "</g></g>"
+
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(label)}">
 <style>
 text{{font-family:'Fira Code','JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:14px;white-space:pre}}
 .title{{fill:{C["dim"]};font-size:12px}}
 {chr(10).join(css)}
+{scroll_css}
 </style>
 <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="10" fill="{C["bg"]}" stroke="{C["border"]}"/>
 <path d="M10 0h{W - 20}a10 10 0 0 1 10 10v24H0V10A10 10 0 0 1 10 0z" fill="{C["bar"]}"/>
 <circle cx="22" cy="17" r="6" fill="{C["tl_red"]}"/><circle cx="42" cy="17" r="6" fill="{C["tl_yellow"]}"/><circle cx="62" cy="17" r="6" fill="{C["tl_green"]}"/>
 <text class="title" x="{W / 2}" y="21" text-anchor="middle">{escape(title)}</text>
+{feed_open}
 {chr(10).join(body)}
+{feed_close}
 </svg>
 '''
     with open(out, "w", encoding="utf-8") as f:
@@ -212,7 +233,6 @@ text{{font-family:'Fira Code','JetBrains Mono','SF Mono',Menlo,Consolas,'Liberat
     print(f"ok  {out}  {W}x{H}  timeline {t:.1f}s / cycle {cycle}s")
 
 
-PROFILE_LIVE = PROFILE[:-1] + stats_lines(fetch_stats()) + PROFILE[-1:]
-build(PROFILE_LIVE, "chawannua@kmitl: ~/profile — zsh", "chawannua terminal profile with live GitHub stats",
-      "chawannua-terminal.svg", 18.0)
-build(REDTEAM, "chawannua@kali: ~/lab/iot-broker — zsh", "chawannua lab session: nmap, mqtt, tshark", "chawannua-redteam.svg", 22.0)
+SESSION = PROFILE[:-1] + stats_lines(fetch_stats()) + [("cmd", "cd ~/lab/iot-broker")] + REDTEAM
+build(SESSION, "chawannua@kmitl: ~ — zsh", "chawannua terminal: profile, live GitHub stats and an IoT lab session",
+      "chawannua-terminal.svg", 32.0, rows=20)
