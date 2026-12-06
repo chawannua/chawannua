@@ -154,18 +154,18 @@ text{font-family:'Fira Code','JetBrains Mono','SF Mono',Menlo,Consolas,'Liberati
 <rect class="c4" x="45.2" y="151" width="110.6" height="20" fill="#0d1117"/>
 <rect class="k4" x="45.2" y="153" width="8" height="16" fill="#c9d1d9"/>
 <text class="l5" x="28" y="190" xml:space="preserve"><tspan fill="#ffbd2e">[gold] </tspan><tspan fill="#c9d1d9">IYIA 2023   </tspan><tspan fill="#58a6ff">linebot-thermoguard     </tspan><tspan fill="#7d8590">heat-index alerts via LINE</tspan></text>
-<text class="l6" x="28" y="214" xml:space="preserve"><tspan fill="#ffbd2e">[gold] </tspan><tspan fill="#c9d1d9">IYIA 2022   </tspan><tspan fill="#58a6ff">smart-iot-calamity      </tspan><tspan fill="#7d8590">multi-hazard telemetry</tspan></text>
+<text class="l6" x="28" y="214" xml:space="preserve"><tspan fill="#ffbd2e">[gold] </tspan><tspan fill="#c9d1d9">IYIA 2022   </tspan><tspan fill="#58a6ff">smart-iot-calamity      </tspan><tspan fill="#7d8590">disaster early-warning &#183; lora</tspan></text>
 <text class="l7" x="28" y="238" xml:space="preserve"><tspan fill="#f85149">[ctf]  </tspan><tspan fill="#c9d1d9">Youth Cyber Bootcamp 2025  </tspan><tspan fill="#f85149">onsite finalist #23</tspan></text>
 <text class="l8" x="28" y="262"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">ls ./projects --pinned</tspan></text>
 <rect class="c8" x="45.2" y="247" width="205.2" height="20" fill="#0d1117"/>
 <rect class="k8" x="45.2" y="249" width="8" height="16" fill="#c9d1d9"/>
 <text class="l9" x="28" y="286" xml:space="preserve"><tspan fill="#58a6ff">air-defense-radar-sim          </tspan><tspan fill="#7d8590">python &#183; pygame</tspan></text>
-<text class="l10" x="28" y="310" xml:space="preserve"><tspan fill="#58a6ff">cubesat-ground-station         </tspan><tspan fill="#7d8590">c++ &#183; python &#183; hardware</tspan></text>
+<text class="l10" x="28" y="310" xml:space="preserve"><tspan fill="#58a6ff">cubesat-ground-station         </tspan><tspan fill="#7d8590">python &#183; lora &#183; balloon flight</tspan></text>
 <text class="l11" x="28" y="334" xml:space="preserve"><tspan fill="#58a6ff">packet-tracer-discord-presence </tspan><tspan fill="#7d8590">python</tspan></text>
 <text class="l12" x="28" y="358"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">gh stats --last-year</tspan></text>
 <rect class="c12" x="45.2" y="343" width="188.0" height="20" fill="#0d1117"/>
 <rect class="k12" x="45.2" y="345" width="8" height="16" fill="#c9d1d9"/>
-<text class="l13" x="28" y="382" xml:space="preserve"><tspan fill="#7d8590">stars </tspan><tspan fill="#ffbd2e">3</tspan><tspan fill="#7d8590">   commits </tspan><tspan fill="#39d353">856</tspan><tspan fill="#7d8590">   prs </tspan><tspan fill="#58a6ff">5</tspan><tspan fill="#7d8590">   issues </tspan><tspan fill="#58a6ff">2</tspan><tspan fill="#7d8590">   contributions </tspan><tspan fill="#39d353">878</tspan></text>
+<text class="l13" x="28" y="382" xml:space="preserve"><tspan fill="#7d8590">stars </tspan><tspan fill="#ffbd2e">3</tspan><tspan fill="#7d8590">   commits </tspan><tspan fill="#39d353">857</tspan><tspan fill="#7d8590">   prs </tspan><tspan fill="#58a6ff">5</tspan><tspan fill="#7d8590">   issues </tspan><tspan fill="#58a6ff">2</tspan><tspan fill="#7d8590">   contributions </tspan><tspan fill="#39d353">879</tspan></text>
 <text class="l14" x="28" y="406" xml:space="preserve"><tspan fill="#7d8590">streak </tspan><tspan fill="#f85149">1d</tspan><tspan fill="#7d8590"> current</tspan><tspan fill="#7d8590">   </tspan><tspan fill="#ffbd2e">6d</tspan><tspan fill="#7d8590"> longest</tspan></text>
 <text class="l15" x="28" y="430"><tspan fill="#39d353">&#10095; </tspan><tspan fill="#c9d1d9">gh langs --top 4</tspan></text>
 <rect class="c15" x="45.2" y="415" width="153.6" height="20" fill="#0d1117"/>

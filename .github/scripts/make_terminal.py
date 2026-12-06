@@ -31,11 +31,11 @@ PROFILE = [
     ("out", [("systems", "blue"), ("  ·  ", "dim"), ("iot & embedded", "green"), ("  ·  ", "dim"), ("cybersecurity & osint", "red")]),
     ("cmd", "ls ./honors"),
     ("out", [("[gold] ", "yellow"), ("IYIA 2023   ", "fg"), ("linebot-thermoguard     ", "cyan"), ("heat-index alerts via LINE", "dim")]),
-    ("out", [("[gold] ", "yellow"), ("IYIA 2022   ", "fg"), ("smart-iot-calamity      ", "cyan"), ("multi-hazard telemetry", "dim")]),
+    ("out", [("[gold] ", "yellow"), ("IYIA 2022   ", "fg"), ("smart-iot-calamity      ", "cyan"), ("disaster early-warning · lora", "dim")]),
     ("out", [("[ctf]  ", "red"), ("Youth Cyber Bootcamp 2025  ", "fg"), ("onsite finalist #23", "purple")]),
     ("cmd", "ls ./projects --pinned"),
     ("out", [("air-defense-radar-sim          ", "cyan"), ("python · pygame", "dim")]),
-    ("out", [("cubesat-ground-station         ", "cyan"), ("c++ · python · hardware", "dim")]),
+    ("out", [("cubesat-ground-station         ", "cyan"), ("python · lora · balloon flight", "dim")]),
     ("out", [("packet-tracer-discord-presence ", "cyan"), ("python", "dim")]),
     ("prompt", ""),
 ]
