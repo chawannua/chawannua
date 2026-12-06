@@ -15,7 +15,7 @@ USER = "chawannua"
 
 W, LINE_H, TOP = 900, 24, 70
 CHAR_W = 8.6          # approx monospace advance at 14px
-TYPE_SPEED = 0.06     # seconds per typed char
+TYPE_SPEED = 0.035    # seconds per typed char
 PAUSE_CMD = 0.35      # pause after a command is typed
 PAUSE_OUT = 0.12      # gap between output lines
 
@@ -40,21 +40,28 @@ PROFILE = [
     ("prompt", ""),
 ]
 
-# Lab scenario: IoT + security, the overlap of the two focus areas.
+# Lab scenario (fictional, reserved .example domain + lab IPs): OSINT -> network -> forensics -> IoT -> report.
 REDTEAM = [
-    ("cmd", "nmap -sV -T4 10.10.10.42"),
-    ("out", [("PORT      STATE  SERVICE  VERSION", "dim")]),
-    ("out", [("22/tcp    open   ssh      OpenSSH 9.6", "fg")]),
-    ("out", [("80/tcp    open   http     nginx 1.24", "fg")]),
-    ("out", [("1883/tcp  open   mqtt     Mosquitto 2.0", "fg"), ("   ← iot broker", "yellow")]),
-    ("cmd", "mosquitto_sub -h 10.10.10.42 -t '#' -v -C 2"),
-    ("out", [("sensors/heat/index   ", "cyan"), ("41.7", "fg")]),
+    ("cmd", "cd ~/lab && ls"),
+    ("out", [("osint/  network/  forensics/  iot/  reports/", "blue")]),
+    ("cmd", "subfinder -d corp.example -silent | httpx -sc -silent"),
+    ("out", [("https://www.corp.example ", "fg"), ("[200]", "green")]),
+    ("out", [("https://vpn.corp.example ", "fg"), ("[302]", "yellow")]),
+    ("out", [("https://dev.corp.example ", "fg"), ("[403]", "red"), ("   ← staging exposed", "red")]),
+    ("cmd", "theHarvester -d corp.example -b crtsh,duckduckgo"),
+    ("out", [("[*] hosts found: ", "dim"), ("14", "cyan"), ("   [*] emails found: ", "dim"), ("6", "cyan"),
+             ("   ← phishing surface", "yellow")]),
+    ("cmd", "nmap -sV -T4 --top-ports 100 10.10.10.0/28"),
+    ("out", [("10.10.10.5    ", "cyan"), ("22/ssh  445/smb   ", "fg"), ("← smbv1 enabled", "red")]),
+    ("out", [("10.10.10.42   ", "cyan"), ("80/http  1883/mqtt ", "fg"), ("← iot broker", "yellow")]),
+    ("cmd", "tshark -r capture.pcap -Y dns -T fields -e dns.qry.name | sort | uniq -c | sort -rn"),
+    ("out", [("    288 upd4te-cdn.example   ", "fg"), ("← beacon every 60s", "red")]),
+    ("out", [("     41 corp.example", "dim")]),
+    ("cmd", "mosquitto_sub -h 10.10.10.42 -t '#' -v -C 1"),
     ("out", [("sensors/seismic/pga  ", "cyan"), ("0.02", "fg"), ("   ← no auth required", "red")]),
-    ("cmd", "tshark -r lab.pcap -Y mqtt -T fields -e mqtt.username | sort -u"),
-    ("out", [("(empty)", "dim"), ("   → anonymous clients only", "red")]),
-    ("out", [("[high] ", "red"), ("unauthenticated mqtt broker · read + publish", "fg")]),
-    ("cmd", "git commit -m \"report: anonymous mqtt access on 10.10.10.42\""),
-    ("out", [("[main 4f2c1ab] report: anonymous mqtt access on 10.10.10.42", "dim")]),
+    ("out", [("[high] ", "red"), ("dns beaconing · smbv1 · anonymous mqtt · exposed staging", "fg")]),
+    ("cmd", "git commit -m \"report: osint + network findings for corp.example\""),
+    ("out", [("[main 9e1d4b7] report: osint + network findings for corp.example", "dim")]),
     ("prompt", ""),
 ]
 
@@ -233,6 +240,6 @@ text{{font-family:'Fira Code','JetBrains Mono','SF Mono',Menlo,Consolas,'Liberat
     print(f"ok  {out}  {W}x{H}  timeline {t:.1f}s / cycle {cycle}s")
 
 
-SESSION = PROFILE[:-1] + stats_lines(fetch_stats()) + [("cmd", "cd ~/lab/iot-broker")] + REDTEAM
-build(SESSION, "chawannua@kmitl: ~ — zsh", "chawannua terminal: profile, live GitHub stats and an IoT lab session",
-      "chawannua-terminal.svg", 32.0, rows=20)
+SESSION = PROFILE[:-1] + stats_lines(fetch_stats()) + REDTEAM
+build(SESSION, "chawannua@kmitl: ~ — zsh", "chawannua terminal: profile, live GitHub stats and an OSINT + network lab session",
+      "chawannua-terminal.svg", 34.0, rows=20)
